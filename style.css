@@ -1,0 +1,396 @@
+
+/* General Styling */
+:root {
+    --peach: #F4C6B5;
+    --blush: #F8DDD2;
+    --ivory: #FFF8F2;
+    --coral: #D99B87;
+    --brown: #75483E;
+    --dark: #49332F;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--ivory);
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5 {
+    color: var(--brown);
+    font-weight: 700;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Navigation */
+.navbar {
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: var(--brown) !important;
+    font-size: 24px;
+}
+
+.nav-link {
+    color: var(--dark);
+    font-weight: 500;
+    margin: 0 8px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--coral) !important;
+}
+
+/* Buttons */
+.peach-btn {
+    background-color: var(--coral);
+    color: white;
+    border: 1px solid var(--coral);
+    border-radius: 30px;
+    padding: 11px 25px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.peach-btn:hover {
+    background-color: var(--brown);
+    border-color: var(--brown);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero-section {
+    padding: 75px 0;
+    background-color: var(--ivory);
+}
+
+.hero-content {
+    padding: 25px;
+}
+
+.hero-tag,
+.section-tag {
+    color: var(--coral);
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.15;
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    color: var(--coral);
+}
+
+.hero-content p {
+    color: #806C65;
+    font-size: 17px;
+    margin-bottom: 30px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 25px;
+    box-shadow: 0 15px 35px rgba(117, 72, 62, 0.12);
+}
+
+/* Introduction */
+.intro-section {
+    padding: 65px 0;
+    background-color: white;
+}
+
+.intro-section h2,
+.why-section h2,
+.section-heading h2 {
+    margin-top: 12px;
+    font-size: 34px;
+}
+
+.section-description {
+    max-width: 700px;
+    margin: 15px auto 0;
+    color: #806C65;
+}
+
+/* Destinations */
+.destination-section {
+    padding: 70px 0;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.view-link {
+    color: var(--brown);
+    font-weight: 600;
+}
+
+.view-link:hover {
+    color: var(--coral);
+}
+
+.destination-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(117, 72, 62, 0.08);
+    transition: 0.3s;
+}
+
+.destination-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(117, 72, 62, 0.15);
+}
+
+.destination-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.destination-info {
+    padding: 20px;
+}
+
+.destination-info h5 {
+    margin-bottom: 5px;
+}
+
+.destination-info p {
+    color: #806C65;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.destination-info span {
+    color: var(--coral);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* Why Choose Us */
+.why-section {
+    padding: 70px 0;
+    background-color: white;
+}
+
+.feature-card {
+    padding: 30px 20px;
+    background-color: var(--ivory);
+    border-radius: 18px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    background-color: var(--blush);
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.feature-card h5 {
+    margin-bottom: 12px;
+}
+
+.feature-card p {
+    color: #806C65;
+    margin: 0;
+}
+
+/* Call to Action */
+.cta-section {
+    padding: 75px 0;
+    background-color: var(--blush);
+}
+
+.cta-section h2 {
+    font-size: 34px;
+}
+
+.cta-section p {
+    color: #806C65;
+    margin: 15px 0 25px;
+}
+
+/* Footer */
+.footer {
+    background-color: var(--brown);
+    color: white;
+    padding: 35px 0 20px;
+}
+
+.footer h4 {
+    color: white;
+}
+
+.footer p {
+    margin: 8px 0;
+    color: #F8DDD2;
+}
+
+.copyright {
+    font-size: 13px;
+    margin-top: 20px !important;
+}
+
+/* Page Styling */
+.page-header {
+    background-color: var(--blush);
+    padding: 55px 0;
+    text-align: center;
+}
+
+.page-header h1 {
+    font-size: 38px;
+}
+
+.page-header p {
+    color: #806C65;
+    margin-top: 10px;
+}
+
+/* Package Cards */
+.package-card {
+    background: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(117, 72, 62, 0.08);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-6px);
+}
+
+.package-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.package-info {
+    padding: 22px;
+}
+
+.package-price {
+    color: var(--coral);
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.package-info p {
+    color: #806C65;
+}
+
+/* Forms */
+.form-section {
+    padding: 55px 0;
+}
+
+.form-container {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(117, 72, 62, 0.08);
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--brown);
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #E8D2C9;
+    border-radius: 10px;
+    padding: 11px 14px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--coral);
+    box-shadow: 0 0 0 0.2rem rgba(217, 155, 135, 0.2);
+}
+
+.form-check-input:checked {
+    background-color: var(--coral);
+    border-color: var(--coral);
+}
+
+/* Confirmation */
+.confirmation-card {
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 25px rgba(117, 72, 62, 0.08);
+}
+
+/* Tables */
+.table thead th {
+    background-color: var(--blush);
+    color: var(--brown);
+}
+
+.table {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 35px 0;
+    }
+
+    .hero-image {
+        margin-top: 30px;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .form-container {
+        padding: 22px;
+    }
+
+    .hero-content .btn {
+        margin: 5px 0;
+    }
+}
